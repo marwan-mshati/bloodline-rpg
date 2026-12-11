@@ -1,6 +1,6 @@
 # Bloodline: a Unity RPG with AI-driven NPCs
 
-**BSc Computer Science graduation project (Video Game Development specialisation)**
+**BSc Computer Science graduation project (Video Game Programming specialisation)**
 University of Prince Edward Island, Cairo Campus. Team of five, September 2025 to May 2026.
 
 Bloodline is a first-person role-playing game set in a low-poly ancient Rome. The player starts with nothing and builds a life in a living town by farming, fishing, blacksmithing, trading at the market, hiring workers and buying property. The other route is crime: pickpocketing, lockpicking and escaping the city guard. NPCs talk through a locally hosted large language model with an offline text-to-speech voice.
