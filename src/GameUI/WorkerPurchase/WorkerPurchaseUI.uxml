@@ -1,0 +1,43 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="../Selling/SellingStyle.uss" />
+    <Style src="WorkerPurchaseUI.uss" />
+    <ui:VisualElement name="ScreenContainer" style="flex-grow: 1; align-items: center; justify-content: center; background-color: rgba(0,0,0,0.55);">
+        <ui:VisualElement name="MainWindow" class="selling-window purchase-window">
+            <ui:VisualElement class="selling-header">
+                <ui:Label text="WORKER MARKET" class="header-title" />
+                <ui:Button name="CloseBtn" text="X" class="selling-close-btn" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="purchase-body">
+                <ui:Label text="Choose which worker you want to hire." class="purchase-subtitle" />
+                <ui:ScrollView class="purchase-grid-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden">
+                    <ui:VisualElement class="purchase-grid">
+                        <ui:Button name="FarmerBtn" class="purchase-card">
+                            <ui:Label name="OfferTitle" text="Farmer" class="purchase-card-title" />
+                            <ui:Label name="OfferPrice" text="500 COINS" class="purchase-card-price" />
+                            <ui:Label name="OfferStatus" text="Available" class="purchase-card-status" />
+                        </ui:Button>
+                        <ui:Button name="ThiefBtn" class="purchase-card">
+                            <ui:Label name="OfferTitle" text="Thief" class="purchase-card-title" />
+                            <ui:Label name="OfferPrice" text="650 COINS" class="purchase-card-price" />
+                            <ui:Label name="OfferStatus" text="Specialist" class="purchase-card-status" />
+                        </ui:Button>
+                        <ui:Button name="BlacksmithBtn" class="purchase-card purchase-card-disabled">
+                            <ui:Label name="OfferTitle" text="Blacksmith" class="purchase-card-title" />
+                            <ui:Label name="OfferPrice" text="COMING SOON" class="purchase-card-price muted-text" />
+                            <ui:Label name="OfferStatus" text="Unavailable" class="purchase-card-status" />
+                        </ui:Button>
+                        <ui:Button name="FisherBtn" class="purchase-card purchase-card-disabled">
+                            <ui:Label name="OfferTitle" text="Fisher" class="purchase-card-title" />
+                            <ui:Label name="OfferPrice" text="COMING SOON" class="purchase-card-price muted-text" />
+                            <ui:Label name="OfferStatus" text="Unavailable" class="purchase-card-status" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement class="transaction-card purchase-feedback-card">
+                    <ui:Label name="FeedbackLabel" text="Choose the worker you want to hire." class="purchase-feedback" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

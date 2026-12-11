@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="CaughtRespawnOverlay.uss" />
+    <ui:VisualElement name="CaughtScreenRoot" class="screen-container caught-screen-root">
+        <ui:VisualElement class="caught-window">
+            <ui:VisualElement class="caught-header">
+                <ui:Label text="CAUGHT BY THE GUARDS" class="caught-header-title" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="caught-body">
+                <ui:Label text="Police caught you." class="caught-main-text" />
+                <ui:Label text="Press R to respawn at your house" class="caught-sub-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

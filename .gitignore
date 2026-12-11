@@ -1,0 +1,15 @@
+# This repository holds selected source files and documentation only.
+# Unity project folders are never committed here.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.unitypackage
+.vs/
+.idea/
+.DS_Store

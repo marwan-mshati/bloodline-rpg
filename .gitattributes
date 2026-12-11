@@ -1,0 +1,6 @@
+* text=auto
+*.cs text diff=csharp
+*.uxml text
+*.uss text
+*.jpg binary
+*.png binary

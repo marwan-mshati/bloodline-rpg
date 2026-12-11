@@ -1,0 +1,36 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="CartInventoryStyles.uss" />
+
+    <ui:VisualElement name="CartRoot" class="cart-root" style="display: none;">
+
+        <!-- GHOST (floating drag icon) -->
+        <ui:VisualElement name="DragGhost" class="drag-ghost">
+            <ui:VisualElement name="GhostIcon" class="item-icon" />
+        </ui:VisualElement>
+
+        <!-- MAIN FRAME -->
+        <ui:VisualElement class="cart-window-frame">
+
+            <!-- LEFT: CART STORAGE -->
+            <ui:VisualElement class="panel-left">
+                <ui:Label name="CartTitle" text="CART STORAGE" class="panel-header" />
+                <ui:ScrollView mode="Vertical" class="scroll-area">
+                    <ui:VisualElement name="CartGrid" class="grid-container" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <!-- RIGHT: PLAYER INVENTORY -->
+            <ui:VisualElement class="panel-right">
+                <ui:Label text="INVENTORY" class="panel-header" />
+                <ui:ScrollView mode="Vertical" class="scroll-area">
+                    <ui:VisualElement name="PlayerGrid" class="grid-container" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <!-- CLOSE BUTTON -->
+            <ui:Button name="CloseBtn" text="X" class="close-btn" />
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

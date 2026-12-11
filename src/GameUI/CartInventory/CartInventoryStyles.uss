@@ -1,0 +1,165 @@
+/* ============================ */
+/*       CART SCREEN ROOT       */
+/* ============================ */
+.cart-root {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================ */
+/*      MAIN WINDOW FRAME       */
+/* ============================ */
+.cart-window-frame {
+    width: 900px;
+    height: 550px;
+    background-color: #f3e5cb;
+    border-width: 6px;
+    border-color: #5d4037;
+    border-radius: 8px;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+/* ============================ */
+/*        PANEL LAYOUT          */
+/* ============================ */
+.panel-left {
+    flex: 1;
+    background-color: #ddd0be;
+    border-right-width: 4px;
+    border-right-color: #8d6e63;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-right {
+    flex: 1;
+    background-color: #f3e5cb;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================ */
+/*       PANEL HEADERS          */
+/* ============================ */
+.panel-header {
+    font-size: 20px;
+    -unity-font-style: bold;
+    color: #4e342e;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom-width: 2px;
+    border-bottom-color: #a1887f;
+    letter-spacing: 1px;
+    -unity-text-align: middle-center;
+}
+
+/* ============================ */
+/*       SCROLL AREAS           */
+/* ============================ */
+.scroll-area {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-radius: 4px;
+    padding: 5px;
+}
+
+.grid-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding-bottom: 20px;
+}
+
+/* ============================ */
+/*          SLOTS               */
+/* ============================ */
+.slot-base {
+    width: 60px;
+    height: 60px;
+    margin: 3px;
+    background-color: #dccbb5;
+    border-width: 2px;
+    border-color: #a1887f;
+    border-radius: 4px;
+    align-items: center;
+    justify-content: center;
+}
+
+.slot-base:hover {
+    border-color: #d4ac0d;
+    background-color: #fff8e1;
+}
+
+/* ============================ */
+/*       CLOSE BUTTON           */
+/* ============================ */
+.close-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+    background-color: #c62828;
+    color: white;
+    font-size: 14px;
+    -unity-font-style: bold;
+    border-width: 2px;
+    border-color: #8d6e63;
+    border-radius: 4px;
+}
+
+.close-btn:hover {
+    background-color: #ff5252;
+}
+
+/* ============================ */
+/*       DRAG GHOST             */
+/* ============================ */
+.drag-ghost {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    display: none;
+}
+
+.item-icon {
+    width: 90%;
+    height: 90%;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.stack-count {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    font-size: 10px;
+    color: white;
+    background-color: rgba(0,0,0,0.7);
+    padding: 0 2px;
+    border-radius: 3px;
+}
+
+/* ============================ */
+/*      HOVER TOOLTIP           */
+/* ============================ */
+.item-tooltip {
+    position: absolute;
+    display: none;
+    background-color: rgba(33, 25, 17, 0.95);
+    color: #fff8e1;
+    font-size: 13px;
+    -unity-font-style: bold;
+    padding: 4px 8px;
+    border-width: 2px;
+    border-color: #a1887f;
+    border-radius: 4px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}

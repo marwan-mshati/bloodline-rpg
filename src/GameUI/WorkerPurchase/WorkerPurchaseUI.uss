@@ -1,0 +1,96 @@
+.purchase-window {
+    width: 760px;
+    height: 500px;
+}
+
+.purchase-body {
+    flex-grow: 1;
+    flex-direction: column;
+    padding: 18px 22px 22px 22px;
+}
+
+.purchase-subtitle {
+    color: #5d4037;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.purchase-grid-scroll {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-bottom: 8px;
+}
+
+.purchase-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-right: 6px;
+}
+
+.purchase-card {
+    width: 48%;
+    height: 124px;
+    margin-bottom: 10px;
+    background-color: #fdfefe;
+    border-width: 2px;
+    border-color: #c7b299;
+    border-radius: 10px;
+    padding: 14px 16px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.purchase-card:hover {
+    border-color: #d4ac0d;
+    background-color: #fff8ef;
+}
+
+.purchase-card:active {
+    translate: 0 2px;
+}
+
+.purchase-card-disabled {
+    opacity: 0.72;
+    background-color: #e5ddd3;
+}
+
+.purchase-card-owned {
+    border-color: #7f8c8d;
+}
+
+.purchase-card-title {
+    color: #3e2723;
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+.purchase-card-price {
+    color: #a04030;
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.purchase-card-status {
+    color: #6d4c41;
+    font-size: 14px;
+    -unity-font-style: italic;
+}
+
+.purchase-feedback-card {
+    flex-shrink: 0;
+    margin-top: 0;
+    background-color: #fffaf2;
+}
+
+.purchase-feedback {
+    color: #6d4c41;
+    font-size: 15px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.muted-text {
+    color: #7b6c60;
+}

@@ -1,0 +1,53 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="../Selling/SellingStyle.uss" />
+    <Style src="HouseMarketUI.uss" />
+    <ui:VisualElement name="ScreenContainer" style="flex-grow: 1;">
+
+        <!-- ── List Panel: full centered window ── -->
+        <ui:VisualElement name="ListPanel" style="flex-grow: 1; align-items: center; justify-content: center; background-color: rgba(0,0,0,0.55);">
+            <ui:VisualElement name="MainWindow" class="selling-window house-market-window">
+                <ui:VisualElement class="selling-header">
+                    <ui:Label text="HOUSE MARKET" class="header-title" />
+                    <ui:VisualElement class="header-right">
+                        <ui:VisualElement class="gold-pill">
+                            <ui:VisualElement class="gold-icon" />
+                            <ui:Label name="CoinsLabel" text="0" class="coins-text" />
+                        </ui:VisualElement>
+                        <ui:Button name="CloseBtn" text="X" class="selling-close-btn" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement class="house-market-body">
+                    <ui:Label text="Browse available houses in the city." class="house-market-subtitle" />
+                    <ui:ScrollView name="HouseListContainer" class="house-list-scroll" />
+                    <ui:VisualElement class="transaction-card house-feedback-card">
+                        <ui:Label name="FeedbackLabel" text="Select a house to preview and purchase." class="house-feedback" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ── Preview HUD: minimal floating bar at the bottom ── -->
+        <ui:VisualElement name="PreviewPanel" style="display: none; flex-grow: 1; justify-content: flex-end; align-items: center;">
+            <!-- Top-left back button -->
+            <ui:Button name="DetailBackBtn" text="BACK" class="preview-back-btn" />
+
+            <!-- Bottom bar -->
+            <ui:VisualElement name="PreviewBar" class="preview-bar">
+                <ui:VisualElement class="preview-bar-info">
+                    <ui:Label name="DetailHouseName" text="House Name" class="preview-bar-name" />
+                    <ui:Label name="DetailHousePrice" text="0 COINS" class="preview-bar-price" />
+                    <ui:Label name="DetailHouseStatus" text="Available" class="preview-bar-status status-available" />
+                </ui:VisualElement>
+                <ui:VisualElement class="preview-bar-actions">
+                    <ui:Button name="DetailBuyBtn" text="BUY" class="preview-buy-btn" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Feedback toast -->
+            <ui:VisualElement name="PreviewFeedbackCard" class="preview-feedback-card" style="display: none;">
+                <ui:Label name="DetailFeedbackLabel" text="" class="preview-feedback-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
