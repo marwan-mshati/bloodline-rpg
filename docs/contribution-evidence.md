@@ -1,10 +1,10 @@
 # Contribution evidence
 
-How the files in `src/` were chosen, so a reviewer can check the claim that they are my work.
+How the files in `src/` were selected and attributed.
 
-- **Source of truth:** the team's private Git repository (Sept 2025 – May 2026; 6 authors; final branch `Trial_Fix`, last commit 17 May 2026).
-- **Method:** `git blame -w` on every C# file the team wrote (third-party packages excluded), counting the lines whose last author is me. This measures who wrote the code that shipped, not who designed or tested it, so it is evidence, not a full account.
-- **Rule for inclusion:** a file is published here only if I wrote at least 90% of its final lines (files under 30 lines skipped). Code I co-wrote with teammates (for example parts of the pickpocketing UI, the delivery UI, the tutorial NPC and the player inventory) stays in the private team repository.
+- **Source:** the team's Git repository (September 2025 – May 2026; 6 authors; final commit 17 May 2026).
+- **Method:** `git blame -w` on every C# file the team wrote (third-party packages excluded), counting the lines whose last author is me. This measures authorship of the shipped code; design and testing work are not captured by it.
+- **Rule for inclusion:** a file is published here only if I wrote at least 90% of its final lines (files under 30 lines skipped). Code co-written with teammates (for example parts of the pickpocketing UI, the delivery UI, the tutorial NPC and the player inventory) is not included.
 
 | Measure | Value |
 |---|---|

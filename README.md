@@ -5,7 +5,7 @@ University of Prince Edward Island, Cairo Campus. Team of five, September 2025 t
 
 Bloodline is a first-person role-playing game set in a low-poly ancient Rome. The player starts with nothing and builds a life in a living town by farming, fishing, blacksmithing, trading at the market, hiring workers and buying property. The other route is crime: pickpocketing, lockpicking and escaping the city guard. NPCs talk through a locally hosted large language model with an offline text-to-speech voice.
 
-This repository is a **showcase of my own part of a team project.** It contains the code I wrote, documentation of the whole game and screenshots from the final build. The complete Unity project stays private, for two reasons: it is joint work of the team, and it depends on licensed third-party art and plugins that cannot be redistributed.
+This repository presents **my contribution to the team project**: the code I wrote, an overview of the whole game and screenshots from the final build. The complete Unity project is the joint work of the team and uses licensed third-party art and plugins, so it is not published.
 
 ![Market square in the final build](docs/screenshots/05_market_square.jpg)
 
@@ -16,7 +16,7 @@ This repository is a **showcase of my own part of a team project.** It contains 
 | ![HUD in the market](docs/screenshots/02_market_hud.jpg) | ![Quest journal](docs/screenshots/06_quest_journal.jpg) |
 | HUD, hotbar, attribute bars and minimap | Quest journal |
 
-*Screenshots are from the final Windows build (17 May 2026), taken in December 2026.*
+*Screenshots from the final Windows build.*
 
 ## The project
 
@@ -37,7 +37,7 @@ The team set out to integrate several techniques that are usually studied separa
 
 ## My contribution
 
-I made 114 of the project's 476 non-merge commits, the most of the six authors. At the final version I was the last author of about 45% of the team-written C#. `git blame` measures who wrote the code that shipped, not who designed or tested it, so the method and limits are set out in [docs/contribution-evidence.md](docs/contribution-evidence.md). My main areas:
+I made 114 of the project's 476 non-merge commits, the most of the six authors, and in the final version I was the last author of about 45% of the team-written C#. The measurement method and a per-file breakdown are in [docs/contribution-evidence.md](docs/contribution-evidence.md). My main areas:
 
 ### 1. The thief and stealth system
 The whole crime gameplay loop, from detection to consequences:
@@ -67,7 +67,7 @@ Workers are NPC labourers the player can hire, rent and assign:
 - **Cart and horse inventories** with UI Toolkit screens (UXML/USS), item tooltips, and a shared popup and controller base. I also reworked the UI sort-order system so overlapping screens no longer drew over each other ([`UIControllerBase.cs`](src/GameUI/Core/UIControllerBase.cs), [`UIPopupController.cs`](src/GameUI/Core/UIPopupController.cs)).
 
 ### 4. Lighting, occlusion and navigation bakes
-According to the commit history, I baked the scene's lightmaps, occlusion-culling data and NavMesh surfaces several times as the map grew.
+I baked the scene's lightmaps, occlusion-culling data and NavMesh surfaces as the map grew.
 
 ## Repository layout
 
@@ -87,19 +87,17 @@ docs/
   screenshots/
 ```
 
-The folder names, including the misspellings (`Activites`, `Sctipts`), are kept exactly as they are in the team project so paths match the original.
+Folder names match the team project, so paths correspond to the original codebase.
 
 ## Building and running
 
-This repository **cannot be built on its own**. The scripts depend on the rest of the team's codebase (item database, attribute manager, activity framework, NPC controller) and on third-party assets, and none of those are published here.
-
-The full project used Unity **2022.3.62f3** together with commercial and free Asset Store packages: Synty POLYGON environments, FinalIK, Odin Inspector, Polyperfect animals, and others. Their licences do not allow redistribution. The LLM dialogue also needs a running Ollama server. The server address is not published.
+The scripts are part of the full team codebase (item database, attribute manager, activity framework, NPC controller) and are presented here as source rather than as a standalone build. The full project used Unity **2022.3.62f3** with licensed Asset Store packages (Synty POLYGON environments, FinalIK, Odin Inspector, Polyperfect animals and others) and an Ollama server for the LLM dialogue.
 
 ## Team and credits
 
 - **Team:** Seif Khalifa, Seif Hesham, Farag Khaled, Marwan Mshati (me), Omar Swar.
 - **Supervisors:** Dr. Hossam Mekawy (academic) and Ramy Wassef (industrial).
-- The LLM dialogue and TTS pipeline, player architecture, camera system, farming, blacksmithing, quests, HUD and most other UI screens were built by my teammates. Their code is not in this repository and is not claimed as mine.
+- The LLM dialogue and TTS pipeline, player architecture, camera system, farming, blacksmithing, quests, HUD and most other UI screens were built by my teammates; their code is not included here.
 - Third-party assets belong to their respective authors.
 
 ## License
